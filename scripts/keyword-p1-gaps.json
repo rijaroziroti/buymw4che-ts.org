@@ -1,0 +1,67 @@
+{
+  "market": "global_english",
+  "updated": "2026-12-04",
+  "game_note": "CoD4 (2007) PC — VAC + PunkBuster. MW4 branding = this game, not 2026 Activision MW.",
+  "p1": [
+    {
+      "keyword": "cod4x cheats",
+      "url": "/products/mw4-cheats/lite/",
+      "intent": "commercial"
+    },
+    {
+      "keyword": "cod4 2d radar",
+      "url": "/products/mw4-cheats/lite/",
+      "intent": "commercial"
+    },
+    {
+      "keyword": "cod4 promod esp",
+      "url": "/blog/mw4-esp-explained/",
+      "intent": "informational"
+    },
+    {
+      "keyword": "cod4 triggerbot settings",
+      "url": "/blog/script/",
+      "intent": "informational"
+    },
+    {
+      "keyword": "cod4 dma cheats",
+      "url": "/products/mw4-cheats/cloud-dma/",
+      "intent": "commercial"
+    },
+    {
+      "keyword": "cod4 dma vs external",
+      "url": "/products/mw4-cheats/cloud-dma/",
+      "intent": "commercial",
+      "note": "Indexed product page; partner checkout on CTA"
+    },
+    {
+      "keyword": "punkbuster cod4 cheats",
+      "url": "/status/",
+      "intent": "informational"
+    },
+    {
+      "keyword": "vac cod4",
+      "url": "/faq/",
+      "intent": "informational"
+    },
+    {
+      "keyword": "cheap cod4 cheats",
+      "url": "/products/mw4-cheats/",
+      "intent": "commercial"
+    }
+  ],
+  "p2": [
+    "aimbot vs esp vs wallhack",
+    "iw3 cheats",
+    "cod4 wallhack chams",
+    "external cod4 cheat",
+    "closet cheat cod4"
+  ],
+  "gsc_checklist": [
+    "Add property https://buymw4cheats.org",
+    "Submit sitemap-index.xml",
+    "After 14 days, export top 50 queries",
+    "Compare queries to docs/seo-inventory.csv h1 column",
+    "Log mismatches in keyword-p1-tracker.md or a sheet"
+  ]
+}
